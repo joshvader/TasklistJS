@@ -1,0 +1,101 @@
+body{
+    font-family:Arial, sans-serif;
+    margin:40px;
+}
+
+h2{
+    text-align: center;
+}
+
+.input-area{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    padding:10px;
+    width: 250px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.task-list{
+   max-width: 500px;
+  margin: 0 auto;
+}
+
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f3f3;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.task.completed {
+  background: #d1ffd1;
+  text-decoration: line-through;
+}
+
+.task button {
+  margin-left: 5px;
+}body{
+    font-family:Arial, sans-serif;
+    margin:40px;
+}
+
+h2{
+    text-align: center;
+}
+
+.input-area{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    padding:10px;
+    width: 250px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.task-list{
+   max-width: 500px;
+  margin: 0 auto;
+}
+
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f3f3;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.task.completed {
+  background: #d1ffd1;
+  text-decoration: line-through;
+}
+
+.task button {
+  margin-left: 5px;
+}
